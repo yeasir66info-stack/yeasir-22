@@ -1,0 +1,16 @@
+nav ul{
+    display: flex;
+     list-style: none;
+}
+
+nav ul li{
+    margin: right 10px;
+    padding:8px;
+}
+nav ul li:hover{
+    background-color:lightgrey;
+}
+
+nav ul a{
+    text-decoration: none;
+}
